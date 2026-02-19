@@ -5,6 +5,7 @@
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
         <RootNamespace>sa_auth</RootNamespace>
+        <UserSecretsId>c7e222d1-3604-4b17-89cb-6df4e29ed664</UserSecretsId>
     </PropertyGroup>
 
 </Project>
